@@ -1,4 +1,5 @@
 # Book metadata. Uncomment the fields that apply.
+title = "Fortschritte der Naturzerstörung"
 # title = ""
 # subtitle = ""
 # author = ""
@@ -6,30 +7,49 @@
 #     { name = "Author 1", url = "https://a1.org/" },
 #     { name = "Author 2", url = "https://a2.org/" },
 # ]
+editor = "Rolf Peter Sieferle"
 # editor = ""
 # compiler = ""
 # introducer = ""
 # translator = ""
 # contributor = ""
 # subject = ""
+publisher = "Suhrkamp Verlag"
 # publisher = { name = "", url = "" }
 # publisher_url = ""
+date = 1988
 # date = 2025
+edition = 1
 # edition = 1
+extent = "375 pages"
 # extent = "123 pages"
+language = "de"
 # language = "en"
+isbn = 3518114891
 # isbn = "" # Use a string to preserve leading zeroes.
 # asin = ""
 # doi = ""
+goodreads = 96436567
 # goodreads = 0
+store_url = "https://www.amazon.de/dp/3518114891"
 # store_url = ""
 # cover_image = "075-level/001.tiff"
+description = """
+Worin besteht die totale Umweltkrise?
+
+Wie ist die Struktur dieser Krise beschaffen?
+
+Durch welche Prozesse wird sie erzeugt?
+
+Wie verhalten sich Naturzusammenhänge
+zu den materiellen Effekten menschlicher Handlungssysteme?
+"""
 # description = """
 # Book description.
 # """
 
 # Cover pages follow the content pages. The spine shares the back cover page.
-num_pages = 0
+num_pages = 384
 front_cover_page = { expr = "{num_pages} + 1" }
 back_cover_page = { expr = "{num_pages} + 2" }
 spine_cover_page = { expr = "{back_cover_page}" }
@@ -41,15 +61,15 @@ color_pages = []
 # image_pages defaults to color_pages, including the covers.
 
 # Physical dimensions before unbinding.
-page_width_mm = 0
-page_height_mm = 0
-pages_block_depth_mm = 0
+page_width_mm = 106.5
+page_height_mm = 176.5
+pages_block_depth_mm = 16.2
 # Override the default softcover allowances if needed.
-book_width_mm = { expr = "{page_width_mm} + 0.5" }
+book_width_mm = 107
 book_height_mm = { expr = "{page_height_mm}" }
-book_depth_mm = { expr = "{pages_block_depth_mm} + 0.6" }
+book_depth_mm = 17
 # Unbinding removes 5 mm by default. Override individual widths when measured.
-unbinded_page_width_mm = { expr = "{page_width_mm} - 5" }
+unbinded_page_width_mm = 105
 unbinded_page_width_front_top_mm = { expr = "{unbinded_page_width_mm} + 0" }
 unbinded_page_width_front_bottom_mm = { expr = "{unbinded_page_width_mm} + 0" }
 unbinded_page_width_back_top_mm = { expr = "{unbinded_page_width_mm} + 0" }
@@ -67,7 +87,7 @@ outside_edge_detection_min_margin_mm = 2.0
 scan_margin_mm = 10
 scan_resolution = 600
 scan_format = "tiff"
-scan_mode = "True Gray"
+scan_mode = "24bit Color[Fast]"
 scan_source = "Automatic Document Feeder(left aligned,Duplex)"
 
 # OpenCV TIFF compression tag 259, Adobe Deflate value 8.
@@ -81,7 +101,14 @@ cover_scanner_calibration_file = "data/scanner-calibration/canon-canoscan-lide-1
 do_crop = false
 crop_size = [1580, 2480]
 crop_x = 168
+crop_odd_box = [
+    {expr = "{crop_x}"},
+    0,
+    1748,
+    2480,
+]
 # crop_odd_box = [168, 0, 1748, 2480]
+crop_even_box = [0, 0, 1580, 2480]
 # crop_even_box = [0, 0, 1580, 2480]
 
 cover_lowthresh = 0.2
@@ -111,8 +138,8 @@ tessdata_base_url = "https://github.com/tesseract-ocr/tessdata_best/raw/main"
 # epub_text_format = "html"
 # epub_images_directory_path = "OEBPS/images"
 
-github_repo_owner = ""
-github_repo_name = ""
+github_repo_owner = "milahu"
+github_repo_name = "rolf-peter-sieferle-fortschritte-der-naturzerstoerung-1988"
 # URLs can reference other top-level config values by name.
 canonical_url_base = "https://{github_repo_owner}.github.io/{github_repo_name}/"
 git_repo_mirror_urls = [
@@ -144,6 +171,7 @@ app_name = "epub-fxl-scanner"
 # isbn = "12345"
 # goodreads = 12345
 # store_url = "https://www.amazon.com/dp/12345"
+scan_margin = 10
 
 [git_repo_onion_hosts]
 "righttoprivacy.onion" = "gg6zxtreajiijztyy5g6bt5o6l3qu32nrg7eulyemlhxwwl6enk6ghad.onion"
